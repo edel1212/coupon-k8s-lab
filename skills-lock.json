@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "skills": {
+    "into": {
+      "source": "jha0313/skills_repo",
+      "commit": "635c845a45788e11ed9c78ef1e9d18d850bceeaa",
+      "sourceType": "github",
+      "skillPath": "into/SKILL.md",
+      "computedHash": "c635a916c700adb2e45ee4e22a33631448e4a4026767e4b8c74234784e87a760",
+      "installMode": "copy"
+    }
+  }
+}
