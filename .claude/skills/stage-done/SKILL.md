@@ -31,4 +31,6 @@ disable-model-invocation: true
 9. **출력 스타일 안내:** 방금 마친 단계가 06이면, 단계 07부터는 기본 출력 스타일로 바꿔도 된다고 알려준다
    (`/output-style default`, 또는 `.claude/settings.json`의 `outputStyle` 삭제).
 10. **Git:** 커밋되지 않은 변경 사항을 요약하고 커밋할지 묻는다.
-    사용자가 동의하면 커밋하고 `git tag stage-NN`을 만든다. push는 사용자가 요청할 때만 한다.
+    사용자가 동의하면 작업 브랜치에 커밋하고, push한 뒤 main으로 가는 PR을 만든다(main이면 브랜치부터 만든다).
+    머지는 사용자가 요청할 때만 한다. 머지된 뒤 main을 pull하고 `git tag stage-NN`을 만든다.
+    아직 머지 전이면 태그는 만들지 않고 "머지 후 태그"를 남은 할 일로 알려준다. 태그 push는 사용자가 요청할 때만 한다.

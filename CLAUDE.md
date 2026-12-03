@@ -57,6 +57,8 @@
 
 ## 커밋
 
-- main에서 작업하고, 단계가 끝나면 `/stage-done`으로 정리한 뒤 `stage-NN` 태그를 찍는다.
+- main에 직접 커밋하지 않는다. `종류/설명` 브랜치(예: `feat/issue-api`, `docs/stage-01-start`)에서 작업하고 PR로 main에 머지한다.
+- PR 머지는 사용자가 요청할 때만 한다.
+- 단계가 끝나면 `/stage-done`으로 정리하고, PR이 머지된 뒤 main에서 `stage-NN` 태그를 찍는다.
 - 커밋 메시지는 `종류(범위): 한국어 요약` 형식(feat, fix, test, refactor, docs, chore, ci)으로 쓴다.
   fix는 본문에 원인을 한 줄 적는다.

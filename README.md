@@ -21,7 +21,7 @@ Kotlin · Spring Boot 4.2 · JDK 25 · Kubernetes(OrbStack) · PostgreSQL · Red
 
 | 단계 | 주제 | 상태 | 시작일 | 완료일 | 예상 | 실제 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | first-deploy · 첫 배포 | 대기 | | | 7h | |
+| 01 | first-deploy · 첫 배포 | 진행 중 | 2026-12-03 | | 7h | |
 | 02 | service-call · 서비스 간 호출 | 대기 | | | 7h | |
 | 03 | data-and-memory · 데이터와 메모리 | 대기 | | | 7h | |
 | 04 | observability · 지표·로그·트레이스 | 대기 | | | 7h | |
@@ -57,6 +57,7 @@ make help                          # 사용할 수 있는 명령 확인
 
 ## 커밋 규칙
 
+- main에 직접 커밋하지 않고, `종류/설명` 브랜치에서 작업한 뒤 PR로 머지한다.
 - 커밋 메시지는 `종류(범위): 한국어 요약` 형식(feat, fix, test, refactor, docs, chore, ci)으로 쓴다.
   fix는 본문에 원인을 한 줄 적는다.
 
