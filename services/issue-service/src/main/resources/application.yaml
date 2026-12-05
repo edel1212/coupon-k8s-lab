@@ -1,3 +1,6 @@
 spring:
   application:
     name: issue-service
+
+coupon:
+  initial-stock: 100   # 메모리 재고의 시작 수량. 테스트나 실험에서 바꿔 쓸 수 있게 코드 밖에 둔다.
