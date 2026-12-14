@@ -1,0 +1,12 @@
+NAME                             READY   STATUS    RESTARTS   AGE
+issue-service-5ff8c48d97-v9kxt   1/1     Running   0          113m
+issue-service-5ff8c48d97-v9kxt   1/1     Terminating   0          117m
+issue-service-5ff8c48d97-v9kxt   1/1     Terminating   0          117m
+issue-service-5ff8c48d97-2xcqw   0/1     Pending       0          0s
+issue-service-5ff8c48d97-2xcqw   0/1     Pending       0          0s
+issue-service-5ff8c48d97-2xcqw   0/1     ContainerCreating   0          0s
+issue-service-5ff8c48d97-v9kxt   0/1     Error               0          117m
+issue-service-5ff8c48d97-2xcqw   0/1     ContainerCreating   0          0s
+issue-service-5ff8c48d97-2xcqw   1/1     Running             0          0s
+issue-service-5ff8c48d97-v9kxt   0/1     Error               0          117m
+issue-service-5ff8c48d97-v9kxt   0/1     Error               0          117m
