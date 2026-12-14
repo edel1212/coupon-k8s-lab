@@ -75,10 +75,6 @@
 - replicas 3으로 늘린 뒤, `kubectl run`으로 띄운 임시 curl Pod에서 Service로 요청을 반복하면 총 몇 장이 발급되나?
   (port-forward는 Pod 하나에만 연결돼 요청이 분산되지 않는다)
 
-면접 질문
-- Pod, Deployment, Service는 각각 무엇인가요?
-- 애플리케이션을 왜 stateless로 만들어야 하나요?
-
 ## 단계 02 · service-call — event-service와 서비스 간 호출
 
 - 예상: 7시간
@@ -92,12 +88,6 @@
 
 실험
 - event-service를 replicas 0으로 내리면 issue-service는 어떻게 응답하나?
-
-면접 질문
-- Service는 Pod를 어떻게 찾나요? (라벨 셀렉터, 클러스터 DNS)
-- liveness와 readiness probe의 차이는?
-- Secret은 안전한가요? (base64 인코딩일 뿐 암호화가 아니다)
-- 이 규모에 서비스를 굳이 나눠야 했나요?
 
 ## 단계 03 · data-and-memory — 데이터와 메모리
 
@@ -115,11 +105,6 @@
 - PostgreSQL Pod를 삭제하면 데이터는 남아 있나?
 - memory limit을 낮게 잡으면 어떻게 되나? (OOMKilled 재현 → `describe`로 원인 확인 → 수정)
 
-면접 질문
-- Deployment와 StatefulSet의 차이는?
-- 컨테이너에서 JVM 메모리는 어떻게 잡나요?
-- DB를 왜 하나만 썼나요? (소유권은 DB·계정으로 분리, 인스턴스는 공유)
-
 ## 단계 04 · observability — 지표, 로그, 트레이스
 
 - 예상: 7시간
@@ -136,10 +121,6 @@
 실험
 - event-service에 일부러 지연을 넣고, Grafana → Zipkin → 로그 순서로 느린 구간을 찾을 수 있나?
 
-면접 질문
-- 장애 원인은 어떻게 찾나요? (지표로 감지 → traceId로 구간 특정 → 같은 traceId의 로그)
-- 지표, 로그, 트레이스는 각각 어떤 질문에 답하나요?
-
 ## 단계 05 · concurrency — 동시성과 장애 재현
 
 - 예상: 7시간
@@ -155,10 +136,6 @@
 실험
 - replicas 1과 3에서 "조회 후 차감" 코드에 k6로 부하를 주면 각각 몇 장이 발급되나?
 
-면접 질문
-- 여러 Pod에서 동시성은 어떻게 막았나요? (JVM 락은 다른 Pod를 막지 못한다)
-- Redis와 DB가 어긋나면요?
-
 ## 단계 06 · zero-downtime — 외부 노출과 무중단 배포
 
 - 예상: 7시간
@@ -171,10 +148,6 @@
 
 실험
 - k6로 발급 요청을 보내는 중에 롤링 업데이트를 하면 몇 건이 실패하나? preStop 적용 후에는?
-
-면접 질문
-- 배포 중 요청 유실은 어떻게 막나요? (종료 신호와 엔드포인트 제거 사이의 타이밍)
-- Ingress와 Gateway API의 차이는?
 
 **여기까지가 면접 방어선.** 단계 06을 마치면 `stage-06` 태그로 직접 쓴 YAML이 보존된다.
 
@@ -193,9 +166,6 @@
 실험
 - 잘못된 값으로 upgrade하면? rollback으로 복구되나?
 
-면접 질문
-- Helm은 왜 쓰나요? 환경별 설정은 어떻게 나눴나요?
-
 ## 단계 08 · gitops — CI/CD와 GitOps
 
 - 예상: 14시간
@@ -209,9 +179,6 @@
 
 실험
 - `kubectl`로 직접 바꾼 값은 어떻게 되나? (ArgoCD self-heal)
-
-면접 질문
-- GitOps가 무엇인가요? push 방식 배포와 무엇이 다른가요?
 
 ## 단계 09 · autoscaling-alerts — 오토스케일링과 알림
 
@@ -228,23 +195,14 @@
 - k6로 순간 부하를 주면 HPA가 Pod를 늘리고 새 Pod가 Ready가 되기까지 몇 초 걸리나?
 - 사전 확장 후 같은 부하를 주면 결과는?
 
-면접 질문
-- HPA만으로 선착순 트래픽을 받을 수 있나요? (반응형이라 늦다 → 사전 확장)
-- 어떤 상황에 알림을 걸고, 어떤 건 안 거나요?
-
 ## 단계 10 · wrap-up — 정리와 버퍼
 
 - 예상: 7시간
-- 새로 생기는 파일: `docs/interview.md`
 
 체크리스트
 - [ ] README 완성: 아키텍처, 실험 결과 요약(그래프 포함), 알려진 한계
-- [ ] 단계 문서의 면접 답변을 모아 `docs/interview.md` 작성
-- [ ] 면접 질문을 소리 내서 답해 보기
+- [ ] `docs/interview.md`의 모의 면접 답변(A)을 모두 채우고 소리 내서 답해 보기
 - [ ] 밀린 단계 보충
-
-면접 질문
-- k8s 실무 경험이 있나요? (전 직장에서는 없었고, 개인 프로젝트로 ○○까지 구축하며 ○○ 문제를 겪고 해결했다)
 
 ## 선택 과제 — 시간이 남을 때
 
@@ -254,8 +212,6 @@ OrbStack 단일 노드로는 할 수 없는 실험을 kind로 한다. kind 클�
 - [ ] kind로 노드 3개짜리 클러스터(control-plane 1 + worker 2), issue-service replicas 3
 - [ ] `kubectl drain`으로 노드를 비우면 Pod가 옮겨가는지 확인
 - [ ] 노드 컨테이너를 `docker stop`으로 내리고 Pod가 다른 노드에서 뜨기까지 시간 측정 (기본 설정으로는 약 5분 남아 있음)
-- 면접 질문: 노드가 죽으면 Pod는 어떻게 되나요? drain과 장애는 무엇이 다른가요?
 
 ### optional-multi-cluster (단계 08 이후)
 - [ ] kind로 dev, prod 클러스터를 만들고 ArgoCD 하나로 같은 차트를 다른 values로 배포
-- 면접 질문: 클러스터를 나누는 것과 namespace로 나누는 것의 차이는?

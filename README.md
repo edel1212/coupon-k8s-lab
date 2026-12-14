@@ -63,7 +63,8 @@ make help                          # 사용할 수 있는 명령 확인
 
 ## 문서
 
-- [커리큘럼](docs/curriculum.md): 단계별 체크리스트, 실험, 면접 질문
-- [단계 기록](docs/stages/): 단계마다 실험 예상과 결과, 재현 방법, 면접 답변
+- [커리큘럼](docs/curriculum.md): 단계별 체크리스트, 실험
+- [면접 질문](docs/interview.md): 단계별 개념 질문, 모의 면접 질문과 내 답변
+- [단계 기록](docs/stages/): 단계마다 실험 예상과 결과, 재현 방법, 면접 답변, 질문 노트(`questions.md`)
 - [장애 기록](docs/troubleshooting/): 증상 → 확인한 명령 → 원인 → 해결
 - [복습 퀴즈 기록](docs/quiz-log.md): 첫 `/quiz` 실행 때 생성됩니다
