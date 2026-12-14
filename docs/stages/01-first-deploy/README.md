@@ -27,7 +27,7 @@
 - [x] 환경 설치: OrbStack(Kubernetes 켜기), JDK 25, k9s
 - [x] issue-service 생성: `POST /coupons/issue`, `GET /coupons/remaining`. 재고는 메모리 변수 100개 + `@Synchronized`
 - [x] 멀티스테이지 Dockerfile(JDK로 빌드, JRE로 실행, non-root). `docker run`으로 먼저 확인
-- [ ] Deployment + Service YAML 직접 작성 → `apply` → `get`/`describe`/`logs` → port-forward로 curl
+- [x] Deployment + Service YAML 직접 작성 → `apply` → `get`/`describe`/`logs` → port-forward로 curl
 
 ## 실험 기록
 
@@ -37,10 +37,16 @@
 ### 실험 1: 30장 발급 후 Pod를 삭제하면 재고는?
 
 - 첫 직감(단계 시작 때, Deployment를 배우기 전): Pod가 모두 지워져 서버에 접속할 수 없으니 4xx 에러가 난다.
-- 예상(실험 직전):
-- 실제 결과:
-- 수치:
-- 예상과 달랐다면 그 이유:
+- 예상(실험 직전): Pod를 지우면 새 Pod가 올라온다. 재고는 100으로 돌아간다.
+  재고는 컨테이너 메모리에 있는데, 새로 생성되는 Pod는 새 컨테이너이기 때문이다.
+- 실제 결과: 예상과 같았다. Pod를 지우자 ReplicaSet이 같은 순간 새 Pod(`2xcqw`)를 만들었고, 새 Pod의 재고는 100이었다.
+  지워진 Pod는 `Terminating` → `Error`로 끝났다. k8s가 보낸 SIGTERM으로 JVM이 종료 코드 143을 남긴 것이라 정상이다.
+  port-forward는 연결된 Pod가 사라지면서 끊겨 다시 켜야 했다.
+- 수치: 재고 100 → 30장 발급 후 70 → Pod 삭제 후 새 Pod에서 100(30장 기록 소실). 새 Pod는 0초 만에 `1/1 Running`.
+  원본: [raw/exp1-pods-watch.txt](raw/exp1-pods-watch.txt)
+- 덧붙인 관찰: Pod 삭제가 아니라 컨테이너만 재시작돼도(RESTARTS 1, 종료 코드 143, Pod 이름 그대로) 재고가 99 → 100으로 돌아갔다.
+- 첫 직감(4xx)이 틀린 이유: Deployment(ReplicaSet)가 원하는 Pod 수를 유지하려고 옛 Pod가 다 끝나기 전에 새 Pod를 띄운다.
+  다만 0초에 Ready가 된 것은 앱이 실제로 준비됐다는 뜻이 아니다. 이 사이 요청이 실패할 수 있다(readinessProbe에서 다룬다).
 
 ### 실험 2: replicas 3에서 Service로 요청을 반복하면 총 몇 장이 발급되나?
 
@@ -91,6 +97,32 @@
   Dockerfile `USER`가 기본값을 선언하고, k8s `securityContext`가 덮어쓰거나 강제한다. runAsNonRoot는 숫자 UID로만 검사할 수 있다.
 - **UID와 GID 차이는?** UID는 사용자 한 명, GID는 사용자 묶음(역할과 비슷). 파일마다 소유자 UID·소유 그룹 GID가 있고
   소유자 → 그룹 → 기타 순으로 권한 칸 하나를 고른다. k8s `fsGroup`은 GID로 여러 컨테이너가 볼륨을 함께 쓰게 한다.
+- **`useradd ... --no-create-home appuser`에서 appuser는?** 맨 끝 인자가 만들 사용자 이름이다. `--no-create-home`은 그 사용자의
+  홈 디렉터리(/home/appuser)를 만들지 말라는 옵션일 뿐, 사용자를 없애는 게 아니다. 앱 실행만 하므로 홈 폴더가 필요 없다.
+- **COPY를 나누면 소스만 바뀔 때 무엇이 다시 빌드되나?** 레이어 캐시는 위에서부터 비교해 처음 바뀐 줄 이후만 다시 실행한다.
+  빌드 파일 → 의존성 다운로드 → `COPY src` 순이면 소스만 바뀔 때 의존성 단계는 캐시를 쓴다. `COPY . .`는 파일 하나만 바뀌어도 전부 다시 한다.
+- **`--no-daemon`은?** Gradle은 다음 빌드를 빠르게 하려고 백그라운드 데몬을 띄우는데, 컨테이너 빌드는 한 번 쓰고 버리므로
+  데몬이 의미 없고 메모리만 쓴다. 그래서 끈다.
+- **이미지 이름은 Dockerfile에 없는데 어디서 정해지나?** `docker build -t issue-service:dev`의 `-t`가 이름:태그를 붙인다.
+  `docker run --name issue`는 컨테이너 이름이고, 그 뒤 `issue-service:dev`가 실행할 이미지다.
+- **Pod, Deployment, Service는 각각?** Pod는 컨테이너를 감싼 실행 단위(언제든 사라짐). Deployment는 원하는 Pod 수를 유지하고
+  버전을 교체한다(ReplicaSet을 통해). Service는 라벨로 Pod들을 찾아 고정된 이름·IP를 주고 요청을 나눈다.
+- **apiVersion은 왜 필요한가?** 같은 kind라도 API 그룹·버전마다 필드가 다를 수 있어, API 서버가 어떤 스키마로 읽을지 정한다.
+  Pod·Service는 핵심 그룹 `v1`, Deployment는 `apps/v1`.
+- **targetPort에 이름을 쓰면?** Deployment의 `ports[].name`(예: http, banana)과 같은 이름을 쓰면 Pod마다 그 이름의 containerPort로 연결된다.
+  포트 번호가 바뀌어도 Service를 고칠 필요가 없다. 이름은 한 Pod 안에서만 구분되면 된다(겹치면 경고만 나고 첫 컨테이너 포트가 쓰인다).
+- **make는 k8s 명령인가? 어디서 실행하나?** Unix 범용 빌드 도구다. 현재 디렉터리의 Makefile을 읽으므로 Makefile이 있는 프로젝트 루트에서 실행한다.
+  실무에서는 이런 스크립트 대신 CI/CD(GitHub Actions)와 Helm·Argo CD가 배포한다. 그래도 kubectl 기본 명령(get/describe/logs/apply)은 직접 알아야 한다.
+- **`-n coupon`의 coupon은 어디서 정해졌나?** (반복 질문) YAML에는 없다. Makefile의 `NAMESPACE ?= coupon`으로 `make deploy`가
+  네임스페이스를 만들고 `kubectl apply -n coupon`으로 넣었다. namespace 결정 순서: YAML → `-n` → context 기본값 → default.
+- **`svc/issue-service`는 무엇이고, 어느 파일의 이름인가?** (반복 질문) `종류/이름` 형식. svc = Service, 이름은 service.yaml의 `metadata.name`.
+  Deployment와 Service가 이름이 같아도 종류가 다르면 겹치지 않는다. 라벨 `app: issue-service`는 이름이 아니라 Service가 Pod를 찾는 기준이다.
+- **port-forward를 안 하면 localhost:8080이 안 되나?** 안 된다. ClusterIP는 클러스터 안에서만 쓰는 주소다. port-forward는
+  Mac → API 서버 → Pod 하나로 가는 임시 터널이라 그 Pod가 사라지면 끊긴다. (OrbStack만 예외로 Mac에서 ClusterIP에 바로 접근된다.)
+- **Pod 삭제 때 옛 Pod가 `Error`로 표시되는데 정상인가?** 정상이다. 이벤트는 `Normal Killing`(k8s가 일부러 SIGTERM을 보냄).
+  JVM이 SIGTERM으로 끝나면 종료 코드 143(128+15)이고, k8s는 0이 아니면 `Error`로 표시한다. 137(SIGKILL)은 OOM이나 유예 시간 초과다.
+- **404와 Connection refused의 차이는?** refused는 그 포트에서 듣는 프로세스가 없다는 뜻이고, 404는 누군가 응답했지만 그 경로를 모른다는 뜻이다.
+  port-forward가 꺼졌다면 refused가 나와야 한다. 404가 나오면 `lsof -nP -iTCP:8080 -sTCP:LISTEN`으로 누가 듣는지 본다.
 
 ## 장애 훈련 기록
 
