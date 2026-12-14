@@ -1,0 +1,25 @@
+# Deployment: "이 Pod를 몇 개 유지하라"고 선언한다. Pod가 죽거나 지워지면 컨트롤러가 다시 만든다.
+# 네임스페이스는 적지 않는다. make deploy가 -n coupon으로 넣어준다.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: issue-service
+  labels:
+    app: issue-service
+spec:
+  replicas: 1                  # 유지할 Pod 수. 실험 2에서 3으로 바꾼다.
+  selector:
+    matchLabels:
+      app: issue-service       # 이 라벨을 가진 Pod를 "내 Pod"로 센다. 아래 template 라벨과 같아야 한다.
+  template:                    # 새 Pod를 만들 때 쓰는 틀
+    metadata:
+      labels:
+        app: issue-service     # Deployment selector와 Service selector가 모두 이 라벨로 Pod를 찾는다.
+    spec:
+      containers:
+        - name: issue-service
+          image: issue-service:dev       # make build가 만든 로컬 이미지. OrbStack은 push 없이 바로 쓴다.
+          imagePullPolicy: IfNotPresent  # 노드에 이미지가 있으면 받지 않는다. 없으면 Docker Hub에서 받으려다 실패한다.
+          ports:
+            - name: http                 # 포트에 이름을 붙이면 Service가 번호 대신 이름으로 가리킬 수 있다.
+              containerPort: 8080        # 앱이 듣는 포트(문서용 표시). 실제로 열리는지는 앱이 정한다.
