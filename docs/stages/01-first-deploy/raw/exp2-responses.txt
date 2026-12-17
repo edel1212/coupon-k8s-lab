@@ -1,0 +1,400 @@
+{"remaining":99,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":99,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":98,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":98,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":97,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":98,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":97,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":96,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":97,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":95,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":96,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":95,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":94,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":96,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":95,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":94,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":93,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":93,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":92,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":94,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":91,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":92,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":90,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":89,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":93,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":92,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":88,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":87,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":86,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":85,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":91,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":91,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":84,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":90,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":89,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":88,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":87,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":86,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":85,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":83,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":82,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":81,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":84,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":83,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":82,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":80,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":79,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":81,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":80,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":78,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":77,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":90,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":76,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":89,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":88,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":87,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":79,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":86,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":75,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":78,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":74,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":85,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":84,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":73,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":72,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":77,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":71,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":70,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":83,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":76,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":69,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":82,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":68,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":75,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":81,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":74,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":80,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":67,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":73,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":72,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":71,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":70,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":66,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":65,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":64,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":63,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":62,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":69,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":61,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":60,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":68,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":79,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":78,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":67,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":77,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":59,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":66,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":65,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":76,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":64,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":63,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":75,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":58,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":57,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":62,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":56,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":74,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":55,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":73,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":72,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":71,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":54,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":53,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":61,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":52,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":70,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":51,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":60,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":69,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":68,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":50,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":59,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":49,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":67,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":58,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":48,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":57,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":56,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":55,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":66,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":54,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":47,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":46,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":65,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":64,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":45,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":44,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":53,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":52,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":43,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":63,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":42,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":51,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":41,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":62,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":61,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":60,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":40,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":50,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":59,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":58,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":57,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":49,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":48,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":56,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":39,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":47,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":38,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":37,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":36,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":46,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":35,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":55,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":45,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":34,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":33,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":32,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":44,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":31,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":43,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":42,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":41,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":54,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":53,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":52,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":51,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":50,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":49,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":48,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":30,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":29,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":47,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":28,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":40,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":39,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":46,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":38,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":27,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":26,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":45,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":25,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":44,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":24,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":23,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":43,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":42,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":41,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":37,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":22,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":21,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":20,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":40,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":36,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":39,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":38,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":35,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":34,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":37,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":36,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":35,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":34,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":33,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":33,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":19,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":32,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":32,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":31,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":31,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":30,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":29,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":18,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":28,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":30,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":17,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":16,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":29,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":15,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":14,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":13,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":12,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":11,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":27,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":10,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":28,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":9,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":27,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":8,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":26,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":26,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":25,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":25,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":7,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":24,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":24,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":23,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":22,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":6,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":23,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":21,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":5,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":4,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":3,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":2,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":1,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":22,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":21,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":20,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":20,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":19,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":0,"pod":"issue-service-5ff8c48d97-2xcqw"}
+{"remaining":18,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":17,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":19,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":16,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":15,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":14,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":13,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":12,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":18,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":11,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":10,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":17,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":16,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":15,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":9,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":8,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":7,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":6,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":5,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":4,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":14,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":3,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":13,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":2,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":12,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":11,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":10,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":9,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":1,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"remaining":0,"pod":"issue-service-5ff8c48d97-w4fq6"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":8,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":7,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":6,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":5,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":4,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":3,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":2,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"remaining":1,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"remaining":0,"pod":"issue-service-5ff8c48d97-kdtbl"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+{"detail":"쿠폰이 모두 소진되었습니다","status":409,"title":"Conflict"}
+pod "curl" deleted
