@@ -29,7 +29,7 @@ disable-model-invocation: true
    진행표의 상태는 "완료", 완료일은 오늘로 바꾼다.
 8. **일정 점검:** 예상 시간과 실제 시간의 차이가 30% 이상이면, 남은 단계의 예상 시간을 조정할지 제안한다.
 9. **출력 스타일 안내:** 방금 마친 단계가 06이면, 단계 07부터는 기본 출력 스타일로 바꿔도 된다고 알려준다
-   (`/output-style default`, 또는 `.claude/settings.json`의 `outputStyle` 삭제).
+   (`AGENTS.md`의 "학습 출력 방식"을 생략하도록 고치고, Claude Code는 `/output-style default` 또는 `.claude/settings.json`의 `outputStyle` 삭제).
 10. **Git:** 커밋되지 않은 변경 사항을 요약하고 커밋할지 묻는다.
     사용자가 동의하면 작업 브랜치에 커밋하고, push한 뒤 main으로 가는 PR을 만든다(main이면 브랜치부터 만든다).
     머지는 사용자가 요청할 때만 한다. 머지된 뒤 main을 pull하고 `git tag stage-NN`을 만든다.
