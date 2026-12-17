@@ -36,24 +36,25 @@ Kotlin · Spring Boot 4.2 · JDK 25 · Kubernetes(OrbStack) · PostgreSQL · Red
 
 ## 시작하기
 
-준비물: OrbStack(Kubernetes 활성화), JDK 25, Docker CLI, kubectl(OrbStack에 포함), Claude Code
+준비물: OrbStack(Kubernetes 활성화), JDK 25, Docker CLI, kubectl(OrbStack에 포함), Codex CLI(주로 사용) 또는 Claude Code
 
 ```bash
 cp .env.local.example .env.local   # 비밀 값은 이 파일에만 (커밋하지 않음)
 make help                          # 사용할 수 있는 명령 확인
 ```
 
-학습은 Claude Code에서 다음 명령으로 진행합니다. 단계 01~06은 Learning 출력 스타일로 진행해, 설계 판단이 들어가는 코드는 직접 작성합니다.
+학습은 Codex(가끔 Claude Code)에서 다음 스킬로 진행합니다. 규칙은 두 도구 모두 `AGENTS.md` 하나를 읽고, 스킬은 `.agents/skills/`에 있습니다.
+스킬은 Codex에서는 `$stage-start`처럼, Claude Code에서는 `/stage-start`처럼 부릅니다. 단계 01~06은 설계 판단이 들어가는 코드를 직접 작성합니다.
 
 | 명령 | 하는 일 |
 | --- | --- |
-| `/stage-start` | 다음 단계 시작: 단계 문서 생성, 진행표 갱신 |
-| `/troubleshoot` | 장애를 인터뷰 방식으로 기록 |
-| `/break-it` | 장애 훈련: Claude가 몰래 심은 장애를 AI 도움 없이 찾기 |
-| `/stage-done` | 단계 마무리: 기록 점검, AI 활용 자가 점검, 면접 답변 정리, 태그 |
-| `/quiz` | 주 1회 복습: 완료한 단계의 질문에 노트 없이 답하기 |
+| `stage-start` | 다음 단계 시작: 단계 문서 생성, 진행표 갱신 |
+| `troubleshoot` | 장애를 인터뷰 방식으로 기록 |
+| `break-it` | 장애 훈련: AI가 몰래 심은 장애를 AI 도움 없이 찾기 |
+| `stage-done` | 단계 마무리: 기록 점검, AI 활용 자가 점검, 면접 답변 정리, 태그 |
+| `quiz` | 주 1회 복습: 완료한 단계의 질문에 노트 없이 답하기 |
 
-공부 한 번은 세션 하나로 합니다. 시작할 때는 `claude`를 실행하고 "이어서 하자", 마칠 때는 "오늘 여기까지"라고 말하면 현재 단계 문서의 "다음 세션 메모"와 "세션 기록"이 갱신됩니다.
+공부 한 번은 세션 하나로 합니다. 시작할 때는 `codex`(또는 `claude`)를 실행하고 "이어서 하자", 마칠 때는 "오늘 여기까지"라고 말하면 현재 단계 문서의 "다음 세션 메모"와 "세션 기록"이 갱신됩니다.
 
 ## 커밋 규칙
 
